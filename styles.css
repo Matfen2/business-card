@@ -1,0 +1,115 @@
+/* Reset & base */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a2e;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Carte */
+#card-personal {
+    position: relative;
+    width: 90%;
+    max-width: 520px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+
+    background-image: url(tron.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Overlay sombre pour lisibilité du texte sur l'image */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.35) 100%);
+    border-radius: inherit;
+}
+
+/* Contenu au-dessus de l'overlay */
+.contain {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    padding: 19px 18px 14px 12px;
+}
+
+/* Photo de profil */
+.picture {
+    flex-shrink: 0;
+}
+
+#card-personal img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+}
+
+/* Textes */
+.info {
+    color: #ffffff;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.6em;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 1em;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.75);
+    margin-top: 6px;
+    letter-spacing: 0.5px;
+}
+
+/* Icônes réseaux */
+.info ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin-top: 14px;
+    justify-content: center;
+}
+
+.info ul a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.2em;
+    display: inline-block;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.info ul a:hover {
+    color: #ffffff;
+    transform: scale(1.2);
+}
+
+/* Responsive mobile */
+@media (max-width: 480px) {
+    .contain {
+        flex-direction: column;
+        text-align: center;
+        padding: 32px 24px;
+    }
+}
