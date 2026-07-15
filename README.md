@@ -58,6 +58,16 @@ cd business-card
 
 ---
 
+## Ce que j'ai appris
+
+- Éviter les conflits de déclarations `transition` (une seule suffit)
+- L'importance de `display: inline-block` pour que `transform: scale()` fonctionne sur un `<a>`
+- Utiliser `background-size: cover` plutôt que `auto` pour couvrir un conteneur
+- Préférer `position: relative` + Flexbox sur le body à `position: absolute` pour centrer une carte
+- Bonnes pratiques d'accessibilité sur les liens icônes
+
+---
+
 ## Auteur
 
 **Mathieu FENOUIL** - Développeur Full-Stack  
